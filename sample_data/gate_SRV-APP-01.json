@@ -1,0 +1,14 @@
+{
+  "host": "SRV-APP-01",
+  "checklist": {
+    "logs_preserved": true,
+    "persistence_removed": true,
+    "credentials_reset": false,
+    "clean_backup_verified": true,
+    "monitoring_enabled": true,
+    "owner_approval": false
+  },
+  "resolved_findings": [
+    {"time": "2026-12-10T03:19:00+11:00", "rule": "account_created", "note": "svc_helpdesk2 confirmed as attacker account and deleted"}
+  ]
+}

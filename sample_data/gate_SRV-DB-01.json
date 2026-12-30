@@ -1,0 +1,15 @@
+{
+  "host": "SRV-DB-01",
+  "checklist": {
+    "logs_preserved": true,
+    "persistence_removed": true,
+    "credentials_reset": true,
+    "clean_backup_verified": true,
+    "monitoring_enabled": true,
+    "owner_approval": true
+  },
+  "resolved_findings": [
+    {"time": "2026-12-10T05:05:00+11:00", "rule": "scheduled_task_created", "note": "SyncHelper task removed after review"},
+    {"time": "2026-12-10T05:06:00+11:00", "rule": "service_installed", "note": "DbSyncSvc service removed after review"}
+  ]
+}
