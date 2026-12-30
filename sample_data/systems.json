@@ -1,0 +1,11 @@
+{
+  "note": "INVENTED example for learning. Not Woolworths' real systems or dependencies.",
+  "systems": [
+    {"name": "identity_service", "host": "SRV-ID-01",  "depends_on": []},
+    {"name": "product_database", "host": "SRV-DB-01",  "depends_on": ["identity_service"]},
+    {"name": "inventory_app",    "host": "SRV-APP-01", "depends_on": ["product_database"]},
+    {"name": "loyalty_service",  "host": "SRV-LOY-01", "depends_on": ["identity_service", "product_database"]},
+    {"name": "delivery_routing", "host": "SRV-DLV-01", "depends_on": ["inventory_app"]},
+    {"name": "online_shop",      "host": "SRV-WEB-01", "depends_on": ["inventory_app", "identity_service"]}
+  ]
+}

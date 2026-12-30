@@ -1,0 +1,12 @@
+{
+  "host": "SRV-LOY-01",
+  "checklist": {
+    "logs_preserved": true,
+    "persistence_removed": true,
+    "credentials_reset": true,
+    "clean_backup_verified": true,
+    "monitoring_enabled": true,
+    "owner_approval": true
+  },
+  "resolved_findings": []
+}
