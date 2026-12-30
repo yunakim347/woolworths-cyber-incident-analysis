@@ -33,7 +33,8 @@ This is an educational case study. I have no access to Woolworths systems or dat
 | 11 Dec | The Guardian reported, citing internal documents, that more than 20 systems were down, including inventory and delivery systems. | Media |
 | 14 Dec | Woolworths estimated a sales loss of about A$180 million for 8-13 December (about A$140 million in Australian Food) and said it found unauthorised access to its systems. It did not say how the attackers got in. | Company |
 | 15-16 Dec | Supply gaps reported in Sydney, Melbourne, south-east Queensland and South Australia. Distribution centres rerouted stock using manual and existing systems. | Company |
-| 16 Dec | The CEO said online shopping would not return before 2027 and would come back in stages once confirmed safe. Credit card information was not accessed. Hundreds of engineers and outside experts were working in shifts with government support. | Company |
+| 16 Dec | The CEO said online shopping would not return before 2027 and would come back in stages once confirmed safe. Credit card information was not accessed. Hundreds of engineers and outside experts were working in shifts with government support. A range of products could be ordered through DoorDash as a stopgap. | Company |
+| 17 Dec | In a TV interview the CEO said she expected online and back-end systems to return within the first few weeks of the new year, without giving an exact deadline. | Media |
 | 18 Dec | New Zealand distribution systems resumed; online ordering stayed disabled. | Company / Media |
 
 ## What is not known
@@ -41,7 +42,7 @@ This is an educational case study. I have no access to Woolworths systems or dat
 - How the attackers gained access, and whether the 8 December activity continued the first intrusion.
 - Who is responsible. Authorities had not named anyone as of mid-December.
 - The full extent of the data accessed. Woolworths said it could not share more while systems were offline and the investigation continued.
-- When online services will fully return. The CEO said she hoped for "well before Easter", which is a hope, not a commitment.
+- When online services will fully return. The CEO has given expectations (a hope of "well before Easter", and "the first few weeks of the new year" as reported on 17 December), but no committed date.
 
 ## Why this matters for my project
 
@@ -52,4 +53,5 @@ The incident is mainly an **availability and recovery** story. The company shut 
 - Woolworths Group, CEO update, 16 December 2026: https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html
 - Wikipedia, "2026 Woolworths cyber attacks" (summary of dated reports, with company, government and media items): https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks
 - ABC News, 16 December 2026: https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788
+- Yahoo News Australia, 17 December 2026: https://au.news.yahoo.com/woolies-online-weeks-boss-205202189.html
 - BleepingComputer, 15 December 2026: https://bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks
